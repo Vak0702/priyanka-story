@@ -1,0 +1,147 @@
+{
+  "childhood": [],
+  "siblings": [
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.39.21.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.22%20(2).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.22.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.23%20(2).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.27%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.28.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.29%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/siblings/WhatsApp%20Image%202026-12-12%20at%2000.40.32%20(2).jpeg",
+      "type": "image"
+    }
+  ],
+  "family": [
+    {
+      "src": "assets/scenes/memories/family/WhatsApp%20Image%202026-12-12%20at%2000.40.28%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/family/WhatsApp%20Image%202026-12-12%20at%2000.40.28%20(2).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/family/WhatsApp%20Image%202026-12-12%20at%2000.40.29.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/family/WhatsApp%20Image%202026-12-12%20at%2000.40.32.jpeg",
+      "type": "image"
+    }
+  ],
+  "achievements": [
+    {
+      "src": "assets/scenes/memories/achievements/WhatsApp%20Image%202026-12-12%20at%2000.40.24%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/achievements/WhatsApp%20Image%202026-12-12%20at%2000.40.24%20(2).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/achievements/WhatsApp%20Image%202026-12-12%20at%2000.40.26%20(1).jpeg",
+      "type": "image"
+    }
+  ],
+  "portraits": [
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.39.22.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.40.22%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.40.23.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.40.27.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.40.30.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/portraits/WhatsApp%20Image%202026-12-12%20at%2000.40.31.jpeg",
+      "type": "image"
+    }
+  ],
+  "funny": [
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.23%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.24.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.26%20(2).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.26%20(3).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.26.jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.31%20(1).jpeg",
+      "type": "image"
+    },
+    {
+      "src": "assets/scenes/memories/funny/WhatsApp%20Image%202026-12-12%20at%2000.40.32%20(1).jpeg",
+      "type": "image"
+    }
+  ],
+  "videos": [
+    {
+      "src": "assets/scenes/memories/videos/WhatsApp%20Video%202026-12-12%20at%2000.40.25.mp4",
+      "type": "video"
+    },
+    {
+      "src": "assets/scenes/memories/videos/WhatsApp%20Video%202026-12-12%20at%2023.07.02.mp4",
+      "type": "video"
+    },
+    {
+      "src": "assets/scenes/memories/videos/WhatsApp%20Video%202026-12-12%20at%2023.10.43.mp4",
+      "type": "video"
+    },
+    {
+      "src": "assets/scenes/memories/videos/WhatsApp%20Video%202026-12-12%20at%2023.10.45.mp4",
+      "type": "video"
+    },
+    {
+      "src": "assets/scenes/memories/videos/WhatsApp%20Video%202026-12-12%20at%2023.10.46.mp4",
+      "type": "video"
+    }
+  ]
+}

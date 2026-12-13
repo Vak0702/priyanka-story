@@ -1,0 +1,144 @@
+.childhood {
+  background: #100d0c;
+}
+
+/* Chapter introduction */
+
+.childhood-heading {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: #100d0c;
+  text-align: center;
+  padding: 24px;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.childhood-heading p {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 6px;
+  margin-bottom: 24px;
+}
+
+.childhood-heading h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 7vw, 100px);
+  font-weight: 400;
+  color: var(--text);
+}
+
+.childhood-heading small {
+  margin-top: 25px;
+  color: #c5ad91;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+/* Radha scene flower petals */
+
+.radha-petals {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.radha-petal {
+  position: absolute;
+  top: -30px;
+
+  border-radius: 70% 30% 70% 30%;
+
+  background: linear-gradient(
+    135deg,
+    #ffd0dc,
+    #ed8da9,
+    #c6537a
+  );
+
+  box-shadow: 0 0 8px #ffc4d540;
+
+  animation: radhaPetalFall linear infinite;
+}
+
+@keyframes radhaPetalFall {
+  0% {
+    transform: translate(0, -30px) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.8;
+  }
+
+  85% {
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translate(100px, 110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Closing screen */
+
+.childhood .birth-ending {
+  background: radial-gradient(
+    ellipse at center,
+    #211610,
+    #100d0c 70%
+  );
+}
+
+.childhood .birth-ending-title {
+  max-width: 950px;
+}
+
+/* Missing image reload button */
+
+.childhood-reload {
+  padding: 12px 25px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  color: var(--text);
+  background: transparent;
+  font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .childhood-heading p {
+    font-size: 9px;
+    letter-spacing: 4px;
+  }
+
+  .childhood-heading h1 {
+    font-size: clamp(35px, 9vw, 65px);
+  }
+
+  .childhood-heading small {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radha-petal {
+    animation: none;
+    display: none;
+  }
+}

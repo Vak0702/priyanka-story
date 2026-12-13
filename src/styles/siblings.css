@@ -1,0 +1,205 @@
+.siblings {
+  background: #120e0b;
+}
+
+/* Chapter introduction */
+
+.siblings-heading {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(
+    ellipse at center,
+    #24180f,
+    #120e0b 75%
+  );
+
+  text-align: center;
+  padding: 24px;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.siblings-heading p {
+  color: #d8b88b;
+  font-size: 11px;
+  letter-spacing: 6px;
+  margin-bottom: 24px;
+}
+
+.siblings-heading h1 {
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(38px, 6vw, 90px);
+  font-weight: 400;
+  color: #f8e6cf;
+  max-width: 1000px;
+}
+
+.siblings-heading small {
+  margin-top: 25px;
+  color: #c5ad91;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+/* Animated dates */
+
+.siblings-date {
+  position: absolute;
+  left: 7%;
+  bottom: 13%;
+  z-index: 5;
+
+  padding: 20px 26px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(15, 10, 6, 0.75),
+    transparent
+  );
+
+  border-left: 2px solid #e3bb80;
+
+  color: #fff0d9;
+  text-shadow: 0 2px 12px #000;
+
+  opacity: 0;
+  visibility: hidden;
+}
+
+.siblings-date h2 {
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(24px, 3vw, 46px);
+  font-weight: 400;
+  margin: 0;
+}
+
+.siblings-date p {
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+  color: #e0c6a4;
+}
+
+/* Emotional narration */
+
+.siblings-narration {
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  right: 0;
+  z-index: 6;
+
+  padding: 40px 8% 20px;
+
+  background: linear-gradient(
+    transparent,
+    rgba(12, 8, 5, 0.85)
+  );
+
+  text-align: center;
+
+  opacity: 0;
+  visibility: hidden;
+}
+
+.siblings-narration p {
+  font-family: var(--font-heading, Georgia);
+  font-size: clamp(20px, 2.6vw, 40px);
+  font-style: italic;
+  line-height: 1.5;
+
+  color: #fff0dc;
+  text-shadow: 0 2px 12px #000;
+
+  max-width: 900px;
+  margin: auto;
+}
+
+.siblings-narration small {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #e3bb80;
+}
+
+/* Ending */
+
+.siblings .birth-ending {
+  background: radial-gradient(
+    ellipse at center,
+    #281b12,
+    #120e0b 75%
+  );
+}
+
+.siblings .birth-ending-title {
+  max-width: 1000px;
+}
+
+.siblings-ending-subtitle {
+  color: #cdb89f;
+  font-family: var(--font-heading, Georgia);
+  font-style: italic;
+  font-size: clamp(16px, 2vw, 25px);
+  margin-top: 20px;
+}
+
+/* Missing asset button */
+
+.siblings-reload {
+  padding: 12px 25px;
+  margin-top: 15px;
+  border: 1px solid #d8b88b;
+  border-radius: 30px;
+  background: transparent;
+  color: #f8e6cf;
+  cursor: pointer;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+  .siblings-heading p {
+    font-size: 9px;
+    letter-spacing: 4px;
+  }
+
+  .siblings-heading h1 {
+    font-size: clamp(32px, 8vw, 65px);
+  }
+
+  .siblings-heading small {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .siblings-date {
+    left: 5%;
+    bottom: 15%;
+    padding: 12px 16px;
+  }
+
+  .siblings-date p {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .siblings-narration {
+    bottom: 12%;
+    padding: 30px 6% 15px;
+  }
+
+  .siblings-narration small {
+    font-size: 10px;
+  }
+}

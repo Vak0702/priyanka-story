@@ -1,0 +1,109 @@
+
+.adulthood {
+  background: #080604;
+  overflow: hidden;
+}
+
+.adulthood .divine-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  pointer-events: none;
+  opacity: 0;
+
+  background: radial-gradient(
+    ellipse at 50% 35%,
+    rgba(255, 214, 140, 0.2),
+    rgba(255, 176, 90, 0.06) 50%,
+    transparent 80%
+  );
+
+  mix-blend-mode: screen;
+}
+
+.adulthood .divine-petals {
+  position: absolute;
+  inset: 0;
+  z-index: 13;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.divine-petal {
+  position: absolute;
+  top: -10%;
+
+  background: linear-gradient(
+    135deg,
+    #ffe1e8,
+    #e991ad 65%,
+    #c9678c
+  );
+
+  border-radius: 75% 0 75% 35%;
+
+  box-shadow: 0 0 8px rgba(255, 191, 210, 0.3);
+
+  animation: divinePetalFall linear infinite;
+}
+
+@keyframes divinePetalFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.85;
+  }
+
+  80% {
+    opacity: 0.7;
+  }
+
+  100% {
+    transform:
+      translate3d(var(--drift), 120vh, 0)
+      rotate(360deg);
+
+    opacity: 0;
+  }
+}
+
+.adulthood .siblings-narration {
+  z-index: 15;
+}
+
+.adulthood .siblings-narration p {
+  color: #fff1df;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.95);
+}
+
+.adulthood .birth-ending {
+  z-index: 30;
+}
+
+.adulthood .birth-ending-date {
+  color: #d7b17d;
+  letter-spacing: 0.4em;
+}
+
+.adulthood .birth-ending-title {
+  color: #fff0dc;
+}
+
+.adulthood .siblings-ending-subtitle {
+  color: #d7bba0;
+}
+
+.adulthood .birth-actions {
+  position: relative;
+  z-index: 35;
+  pointer-events: auto;
+}
+
+.adulthood .birth-actions button {
+  pointer-events: auto;
+  cursor: pointer;
+}

@@ -1,0 +1,393 @@
+
+.memories {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+  background: #0c0908;
+  color: #fff2e2;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.memories-slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.memories-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px;
+  text-align: center;
+  color: #d8b994;
+  letter-spacing: 2px;
+}
+
+/* Chapter titles */
+
+.memories-copy {
+  position: relative;
+  z-index: 5;
+  width: min(90%, 950px);
+  padding: 25px;
+  text-align: center;
+}
+
+.memories-copy span {
+  display: block;
+  margin-bottom: 28px;
+  color: #c9a77e;
+  font-size: 12px;
+  letter-spacing: 6px;
+}
+
+.memories-copy h1 {
+  margin: 0 0 25px;
+  font-size: clamp(32px, 6vw, 85px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #fff0dc;
+}
+
+.memories-copy p {
+  margin: 15px 0;
+  font-size: clamp(16px, 2vw, 25px);
+  line-height: 1.7;
+  color: #cbb6a4;
+  font-style: italic;
+}
+
+/* Blurred photographic background */
+
+.memories-background {
+  position: absolute;
+  inset: -30px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(35px) brightness(0.35);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* Main photograph */
+
+.memories-photo-frame {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 86vw;
+  max-height: 83vh;
+  max-height: 83dvh;
+  padding: 12px 12px 0;
+  background: #f2e7d5;
+  box-shadow:
+    0 25px 80px #0009,
+    0 0 45px #e7b57918;
+}
+
+.memories-photo-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  max-width: min(82vw, 1250px);
+  max-height: 70vh;
+  max-height: 70dvh;
+  object-fit: contain;
+}
+
+.memories-photo-caption {
+  padding: 16px 8px;
+  text-align: center;
+  font-size: clamp(12px, 1.4vw, 17px);
+  font-style: italic;
+  color: #594437;
+}
+
+.memories-counter {
+  position: absolute;
+  bottom: 90px;
+  right: 35px;
+  z-index: 5;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e5cdb2;
+}
+
+/* Childhood: old photographs */
+
+.memories--childhood {
+  background: #302219;
+}
+
+.memories--childhood .memories-photo-frame {
+  background: #e8d7b9;
+  border-radius: 2px;
+}
+
+/* Siblings: Polaroids */
+
+.memories--siblings {
+  background: #201712;
+}
+
+.memories--siblings .memories-photo-frame {
+  padding: 15px 15px 0;
+  background: #fff4e6;
+}
+
+.memories--siblings .memories-photo-caption {
+  padding: 23px 10px;
+}
+
+/* Family: warm and elegant */
+
+.memories--family {
+  background: #24180f;
+}
+
+.memories--family .memories-photo-frame {
+  border: 3px solid #b99a65;
+  background: #2b2118;
+}
+
+.memories--family .memories-photo-caption {
+  color: #e2cba5;
+}
+
+/* Achievements: cinematic gallery */
+
+.memories--achievements {
+  background: #090e17;
+}
+
+.memories--achievements .memories-photo-frame {
+  border: 1px solid #b7a17a;
+  background: #10151e;
+  box-shadow: 0 0 70px #bda47720;
+}
+
+.memories--achievements .memories-photo-caption {
+  color: #e5d5b6;
+}
+
+/* Portraits: minimal editorial look */
+
+.memories--portraits .memories-photo-frame {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.memories--portraits .memories-photo-frame img {
+  max-height: 78vh;
+  max-height: 78dvh;
+  border-radius: 3px;
+}
+
+.memories--portraits .memories-photo-caption {
+  display: none;
+}
+
+/* Funny: playful scrapbook */
+
+.memories--funny {
+  background: #38242d;
+}
+
+.memories--funny .memories-photo-frame {
+  background: #ffe5df;
+  border: 4px solid #fff0d8;
+  border-radius: 5px;
+}
+
+.memories--funny .memories-photo-caption {
+  color: #a34e65;
+  font-weight: bold;
+}
+
+/* Videos */
+
+.memories-video-frame {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 92vw;
+  height: 82vh;
+  height: 82dvh;
+  background: #000;
+  box-shadow: 0 0 80px #000a;
+  overflow: hidden;
+}
+
+.memories-video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.memories-recording {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 7px 10px;
+  background: #0008;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: #ffb3a0;
+}
+
+/* Cinematic overlays */
+
+.memories-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 50%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+}
+
+.memories-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Playback controls */
+
+.memories-controls {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 30;
+}
+
+.memories-controls button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #ffffff30;
+  background: #0007;
+  color: #fff0dc;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  transition: background 0.3s;
+}
+
+.memories-controls button:hover {
+  background: #ffffff25;
+}
+
+.memories-controls button:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+/* Progress indicator */
+
+.memories-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 35;
+  background: #ffffff12;
+}
+
+.memories-progress div {
+  height: 100%;
+  background: #d4b080;
+  transition: width 0.7s ease;
+}
+
+/* Ending screen */
+
+.memories-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.memories-actions button,
+.memories-loading button {
+  padding: 13px 25px;
+  border: 1px solid #bfa17c;
+  border-radius: 4px;
+  background: transparent;
+  color: #e9d1b4;
+  font: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.memories-actions button:hover,
+.memories-loading button:hover {
+  background: #d4b080;
+  color: #160f0a;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .memories-copy span {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .memories-photo-frame {
+    max-width: 94vw;
+    padding: 8px 8px 0;
+  }
+
+  .memories-photo-frame img {
+    max-width: 86vw;
+    max-height: 68dvh;
+  }
+
+  .memories--portraits .memories-photo-frame img {
+    max-height: 74dvh;
+  }
+
+  .memories-counter {
+    right: 15px;
+    bottom: 85px;
+  }
+
+  .memories-video-frame {
+    width: 100%;
+    height: 78dvh;
+  }
+
+  .memories-actions {
+    gap: 10px;
+  }
+}

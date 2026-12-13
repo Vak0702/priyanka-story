@@ -1,0 +1,238 @@
+.birth {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.birth-frame {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.birth-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  will-change: transform;
+  user-select: none;
+}
+
+/* Cinematic edge shading */
+
+.birth-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 45%,
+    rgba(0, 0, 0, 0.35) 100%
+  );
+}
+
+/* Subtle film grain */
+
+.birth-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 21;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Floating particles */
+
+.birth-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 22;
+  pointer-events: none;
+}
+
+.birth-particles span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffe1ac;
+  box-shadow: 0 0 7px #ffd29b;
+  opacity: 0;
+  animation: birthFloat linear infinite;
+}
+
+@keyframes birthFloat {
+  0% {
+    transform: translate(0, 30px);
+    opacity: 0;
+  }
+
+  25% {
+    opacity: 0.3;
+  }
+
+  75% {
+    opacity: 0.2;
+  }
+
+  100% {
+    transform: translate(35px, -70px);
+    opacity: 0;
+  }
+}
+
+/* Movie-style black bars */
+
+.birth-letterbox {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 6vh;
+  background: #000;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.birth-letterbox.top {
+  top: 0;
+}
+
+.birth-letterbox.bottom {
+  bottom: 0;
+}
+
+/* Closing title */
+
+.birth-ending {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  background: #08090d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.birth-ending-date {
+  font-size: 11px;
+  letter-spacing: 6px;
+  color: var(--gold);
+  margin-bottom: 28px;
+}
+
+.birth-ending-title {
+  font-family: var(--font-heading);
+  font-size: clamp(35px, 6vw, 85px);
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+/* Chapter controls */
+
+.birth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+  animation: birthActionsReveal 1s ease forwards;
+}
+
+.birth-actions button {
+  padding: 12px 24px;
+  border: 1px solid #d5b78e60;
+  border-radius: 40px;
+  color: var(--text);
+  background: transparent;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.birth-actions button:hover {
+  background: #d5b78e20;
+  transform: translateY(-2px);
+}
+
+@keyframes birthActionsReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Loading screen */
+
+.birth-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  background: #08090d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.birth-loading span {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #d5b78e30;
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: birthSpin 1s linear infinite;
+}
+
+@keyframes birthSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile optimization */
+
+@media (max-width: 768px) {
+  .birth-image {
+    object-fit: contain;
+  }
+
+  .birth-letterbox {
+    height: 4vh;
+  }
+
+  .birth-ending-date {
+    font-size: 9px;
+    letter-spacing: 4px;
+  }
+
+  .birth-ending-title {
+    font-size: clamp(30px, 8vw, 50px);
+  }
+
+  .birth-actions {
+    margin-top: 30px;
+  }
+}
